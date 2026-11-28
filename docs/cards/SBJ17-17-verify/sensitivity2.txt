@@ -1,0 +1,11 @@
+baseline AC1 tests-unchanged: PASS: tests unchanged 
+mutant test-line (workflow-app/src/test/java/com/example/salesbatch/workflow/Await.java): M	workflow-app/src/test/java/com/example/salesbatch/workflow/Await.java FAIL: existing test sources changed since 50a119c 
+mutant test-delete: D	workflow-app/src/test/java/com/example/salesbatch/workflow/Await.java FAIL: existing test sources changed since 50a119c 
+mutant test-ignored (spark-job/src/test/scala/com/example/salesbatch/spark/AC2SmallRegionIsReadTest.scala): M	spark-job/src/test/scala/com/example/salesbatch/spark/AC2SmallRegionIsReadTest.scala FAIL: existing test sources changed since 50a119c 
+### class-file mutant: java.version 11
+baseline AC3: PASS: AC3 all 57 class files checked: common and workflow-app Java 17 (major 61); spark-job Scala 2.12 major 52, built with -release:17, its 4 test classes run on Java 17 (SBJ17-Q29)
+1
+build exit 0
+mutant java.version-11 -> AC3: SURVIVED | PASS: AC3 all 57 class files checked: common and workflow-app Java 17 (major 61); spark-job Scala 2.12 major 52, built with -release:17, its 4 test classes run on Java 17 (SBJ17-Q29)
+build exit 1
+mutant scalac-release-11 -> AC3: KILLED | FAIL: spark-job/pom.xml does not compile the Scala job against the Java 17 API (-release:17)
