@@ -6,7 +6,8 @@
 # Run: the README's manual build ("Manual equivalent (macOS, Linux ...)", section 3.2,
 #   mvn -B -DskipTests package dependency:build-classpath -Dmdep.outputFile=target/local-classpath.txt)
 # runs in a container that holds JDK 17 and no other JDK (the pipeline's runner has JDK 8, 11 and 21 installed, so it
-# cannot show "only"), on a copy of HEAD (git archive), and must pass and leave Java 17 class files.
+# cannot show "only"), on a copy of HEAD (git archive), and must pass and leave Java 17 class files for common and
+# workflow-app (major 61) and, for the Scala 2.12 spark-job, major 52 class files built against Java 17 (SBJ17-Q29).
 # setup-local.cmd is Windows-only and is checked statically (docs/cards/SBJ17-17.md, Test design).
 set -euo pipefail
 cd "$(dirname "$0")/../../.."
@@ -45,7 +46,9 @@ git archive --format=tar HEAD | docker run --rm -i -v "$m2:/root/.m2/repository"
     [ -n "$f" ] || { echo "FAIL: $m built no class files" >&2; exit 4; }
     major=$(od -An -tu1 -j6 -N2 "$f" | awk "{print \$1 * 256 + \$2}")
     echo "$m: $f major $major"
-    [ "$major" = 61 ] || { echo "FAIL: $m class files are major $major, not 61" >&2; exit 4; }
+    # spark-job is Scala 2.12: major 52, compiled against the Java 17 API (SBJ17-Q29); the Java modules major 61.
+    want=61; [ "$m" = spark-job ] && want=52
+    [ "$major" = "$want" ] || { echo "FAIL: $m class files are major $major, not $want" >&2; exit 4; }
   done
   [ -s target/local-classpath.txt ] || [ -s spark-job/target/local-classpath.txt ] || { echo "FAIL: no local-classpath.txt" >&2; exit 4; }
 ' > "$out/build.log" 2>&1 || { tail -40 "$out/build.log" >&2; fail "the README's manual build does not pass with only JDK 17 installed (log $out/build.log)"; }
