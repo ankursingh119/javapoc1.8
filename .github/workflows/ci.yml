@@ -14,6 +14,9 @@
 # - SBJ17-14: scripts/hbase2/acceptance AC1 to AC4 (AC2 after the runs it reads).
 # - SBJ17-16: scripts/java17s1/acceptance AC1 to AC3 (server and job on Java 17; the cluster on a Java 17 image).
 # - SBJ17-17: scripts/java17f/acceptance AC1 to AC6, the person's criteria for the Java 17 flip.
+# - SBJ17-22: scripts/hardening/acceptance AC1, AC2 and AC4 (read-only token, actions pinned by hash, Dependabot for
+#   actions); its AC3 (steps otherwise unchanged) is the card's own check, to be removed by the next card that edits
+#   the steps.
 # Two workflow-app tests are timing-sensitive: a rare red run is expected, and failed tests are never retried.
 name: CI
 
@@ -116,6 +119,14 @@ jobs:
         run: bash scripts/java17f/acceptance/AC5_readme_setup_needs_only_jdk17.sh
       - if: success() || failure()
         run: bash scripts/java17f/acceptance/AC6_no_main_source_change.sh
+      - if: success() || failure()
+        run: bash scripts/hardening/acceptance/AC1_token_read_only.sh
+      - if: success() || failure()
+        run: bash scripts/hardening/acceptance/AC2_actions_pinned_by_hash.sh
+      - if: success() || failure()
+        run: bash scripts/hardening/acceptance/AC3_job_steps_otherwise_unchanged.sh
+      - if: success() || failure()
+        run: bash scripts/hardening/acceptance/AC4_dependabot_actions_weekly.sh
       - if: failure()
         run: docker logs --tail 300 sales-hbase
       - if: always()
