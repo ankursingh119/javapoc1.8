@@ -1,0 +1,8 @@
+# Card SBJ17-22 (docs/cards/SBJ17-22.md): weekly pull requests that update the actions .github/workflows/ci.yml pins
+# by commit hash, hash and version comment together. GitHub Actions only, by the person's decision (SBJ17-Q34).
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
