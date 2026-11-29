@@ -1,0 +1,6 @@
+1
+clean build exit 0
+common/target/classes/com/example/salesbatch/common/AggRecord.class major 55
+workflow-app/target/classes/com/example/salesbatch/workflow/config/AppConfig.class major 55
+mutant java.version-11 (clean) -> AC3: KILLED | FAIL: 47 of 57 class files are not at the agreed level (common, workflow-app major 61; spark-job major 52)
+restored build exit 0

@@ -1,0 +1,12 @@
+baseline AC4_earlier_checks_run_on_java17: PASS: AC4 every earlier card's lasting check (21) runs in the one Java 17 job, none asserting Java 8
+baseline AC6_no_main_source_change: PASS: AC6 no main source file changed since 50a119c
+warning: in the working copy of 'workflow-app/src/main/java/com/example/salesbatch/workflow/web/DataController.java', LF will be replaced by CRLF the next time Git touches it
+mutant workflow-main-line -> AC6_no_main_source_change: KILLED | FAIL: main sources changed since 50a119c
+warning: in the working copy of 'spark-job/src/main/scala/com/example/salesbatch/spark/SalesAggregator.scala', LF will be replaced by CRLF the next time Git touches it
+mutant scala-main-line -> AC6_no_main_source_change: KILLED | FAIL: main sources changed since 50a119c
+warning: in the working copy of 'common/src/main/java/x/X.java', LF will be replaced by CRLF the next time Git touches it
+mutant new-main-file -> AC6_no_main_source_change: KILLED | FAIL: main sources changed since 50a119c
+warning: in the working copy of '.github/workflows/ci.yml', LF will be replaced by CRLF the next time Git touches it
+mutant ref-check-removed -> AC4_earlier_checks_run_on_java17: KILLED | FAIL: 1 of 21 lasting checks do not run in job jdk17 on every build
+warning: in the working copy of '.github/workflows/ci.yml', LF will be replaced by CRLF the next time Git touches it
+mutant spark35-check-removed -> AC4_earlier_checks_run_on_java17: KILLED | FAIL: 1 of 21 lasting checks do not run in job jdk17 on every build

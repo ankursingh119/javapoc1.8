@@ -1,0 +1,20 @@
+### baseline build + tests on openjdk version "17.0.15" 2025-04-15
+mvn test exit 1
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0
+[WARNING] Tests run: 8, Failures: 0, Errors: 0, Skipped: 3
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0
+baseline AC1_one_java17_job_all_tests_pass: FAIL: spark-job: 3 tests skipped
+baseline AC3_class_files_java17: PASS: AC3 all 57 class files checked: common and workflow-app Java 17 (major 61); spark-job Scala 2.12 major 52, built with -release:17, its 4 test classes run on Java 17 (SBJ17-Q29)
+baseline AC4_earlier_checks_run_on_java17: PASS: AC4 every earlier card's lasting check (21) runs in the one Java 17 job, none asserting Java 8
+baseline AC6_no_main_source_change: PASS: AC6 no main source file changed since 50a119c
+mutant test-line -> AC1_one_java17_job_all_tests_pass: KILLED | FAIL: spark-job: 3 tests skipped
+mutant test-delete -> AC1_one_java17_job_all_tests_pass: KILLED | FAIL: spark-job: 3 tests skipped
+mutant allowed-to-fail -> AC1_one_java17_job_all_tests_pass: KILLED | FAIL: job jdk17 is allowed to fail (continue-on-error: true)
+mutant job-renamed -> AC1_one_java17_job_all_tests_pass: KILLED | FAIL: job jdk17 is named 'JDK 17 (allowed to fail)', not 'JDK 17'
+mutant main-line -> AC6_no_main_source_change: KILLED | FAIL: main sources changed since 50a119c
+mutant check-gated -> AC4_earlier_checks_run_on_java17: KILLED | FAIL: 1 of 21 lasting checks do not run in job jdk17 on every build
+mutant readme-jdk8 -> AC5_readme_setup_needs_only_jdk17: KILLED | FAIL: README.md still names Java 8 for the setup (1 lines)
+### class-file mutant: parent pom release 11
+0
+build exit 0
+mutant release-11 -> AC3: KILLED | FAIL: spark-job has no surefire reports (run mvn -B test first)

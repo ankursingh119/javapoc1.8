@@ -1,0 +1,152 @@
+== env default (old-default vs new-default)
+  same sales-20261113.csv (COMPLETED, 9 cells)
+  same sales-20261115.csv (COMPLETED, 27 cells)
+  same sales-bad.csv (FAILED, 0 cells)
+  same sweep-01-empty.csv (COMPLETED, 0 cells)
+  same sweep-02-header-only.csv (COMPLETED, 0 cells)
+  same sweep-03-one-row.csv (COMPLETED, 3 cells)
+  same sweep-04-reordered.csv (COMPLETED, 9 cells)
+  same sweep-05-negative.csv (COMPLETED, 3 cells)
+  same sweep-06-zero.csv (COMPLETED, 3 cells)
+  same sweep-07-ties.csv (COMPLETED, 6 cells)
+  same sweep-08-many-decimals.csv (COMPLETED, 3 cells)
+  same sweep-09-large.csv (COMPLETED, 3 cells)
+  same sweep-10-int-overflow.csv (FAILED, 0 cells)
+  DIFF sweep-11-bad-amount.csv: outcome
+      4c4
+      < error=Line 2: bad number (null)
+      ---
+      > error=Line 2: bad number (Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.)
+  same sweep-12-missing-column.csv (FAILED, 0 cells)
+  same sweep-13-extra-column.csv (FAILED, 0 cells)
+  same sweep-14-empty-region.csv (COMPLETED, 3 cells)
+  same sweep-15-unicode-region.csv (COMPLETED, 6 cells)
+  same sweep-16-crlf.csv (COMPLETED, 6 cells)
+  same sweep-17-spaces.csv (COMPLETED, 3 cells)
+  same sweep-18-exponent.csv (COMPLETED, 3 cells)
+  same sweep-19-comma-decimal.csv (FAILED, 0 cells)
+  same sweep-20-null-word.csv (COMPLETED, 3 cells)
+  same sweep-21-qty-change.csv (COMPLETED, 3 cells)
+  same sweep-22-amount-change.csv (COMPLETED, 3 cells)
+  same sweep-23-region-change.csv (COMPLETED, 3 cells)
+  same sweep-24-product-change.csv (COMPLETED, 3 cells)
+  same sweep-25-dup-order.csv (COMPLETED, 3 cells)
+== env fa-IR (old-fa-IR vs new-fa-IR)
+D:/Genpact Sample/javapoc_programme/.prime/tmp/SBJ17-17/verify/compare.sh: line 24: old-fa-IR/reports/report-20310101.csv: No such file or directory
+  DIFF sales-20261113.csv: outcome report
+      5c5
+      < report=no
+      ---
+      > report=yes
+  same sales-20261115.csv (COMPLETED, 27 cells)
+  same sales-bad.csv (FAILED, 0 cells)
+  same sweep-01-empty.csv (COMPLETED, 0 cells)
+  same sweep-02-header-only.csv (COMPLETED, 0 cells)
+  same sweep-03-one-row.csv (COMPLETED, 3 cells)
+  same sweep-04-reordered.csv (COMPLETED, 9 cells)
+  same sweep-05-negative.csv (COMPLETED, 3 cells)
+  same sweep-06-zero.csv (COMPLETED, 3 cells)
+  same sweep-07-ties.csv (COMPLETED, 6 cells)
+  same sweep-08-many-decimals.csv (COMPLETED, 3 cells)
+  same sweep-09-large.csv (COMPLETED, 3 cells)
+  same sweep-10-int-overflow.csv (FAILED, 0 cells)
+  DIFF sweep-11-bad-amount.csv: outcome
+      4c4
+      < error=Line 2: bad number (null)
+      ---
+      > error=Line 2: bad number (Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.)
+  same sweep-12-missing-column.csv (FAILED, 0 cells)
+  same sweep-13-extra-column.csv (FAILED, 0 cells)
+  same sweep-14-empty-region.csv (COMPLETED, 3 cells)
+  same sweep-15-unicode-region.csv (COMPLETED, 6 cells)
+  same sweep-16-crlf.csv (COMPLETED, 6 cells)
+  same sweep-17-spaces.csv (COMPLETED, 3 cells)
+  same sweep-18-exponent.csv (COMPLETED, 3 cells)
+  same sweep-19-comma-decimal.csv (FAILED, 0 cells)
+  same sweep-20-null-word.csv (COMPLETED, 3 cells)
+  same sweep-21-qty-change.csv (COMPLETED, 3 cells)
+  same sweep-22-amount-change.csv (COMPLETED, 3 cells)
+  same sweep-23-region-change.csv (COMPLETED, 3 cells)
+  same sweep-24-product-change.csv (COMPLETED, 3 cells)
+  same sweep-25-dup-order.csv (COMPLETED, 3 cells)
+== env tr-TR (old-tr-TR-alone vs new-tr-TR)
+  same sales-20261113.csv (COMPLETED, 9 cells)
+  same sales-20261115.csv (COMPLETED, 27 cells)
+  same sales-bad.csv (FAILED, 0 cells)
+  same sweep-01-empty.csv (COMPLETED, 0 cells)
+  same sweep-02-header-only.csv (COMPLETED, 0 cells)
+  same sweep-03-one-row.csv (COMPLETED, 3 cells)
+  same sweep-04-reordered.csv (COMPLETED, 9 cells)
+  same sweep-05-negative.csv (COMPLETED, 3 cells)
+  same sweep-06-zero.csv (COMPLETED, 3 cells)
+  same sweep-07-ties.csv (COMPLETED, 6 cells)
+  same sweep-08-many-decimals.csv (COMPLETED, 3 cells)
+  same sweep-09-large.csv (COMPLETED, 3 cells)
+  same sweep-10-int-overflow.csv (FAILED, 0 cells)
+  DIFF sweep-11-bad-amount.csv: outcome
+      4c4
+      < error=Line 2: bad number (null)
+      ---
+      > error=Line 2: bad number (Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.)
+  same sweep-12-missing-column.csv (FAILED, 0 cells)
+  same sweep-13-extra-column.csv (FAILED, 0 cells)
+  same sweep-14-empty-region.csv (COMPLETED, 3 cells)
+  same sweep-15-unicode-region.csv (COMPLETED, 6 cells)
+  same sweep-16-crlf.csv (COMPLETED, 6 cells)
+  same sweep-17-spaces.csv (COMPLETED, 3 cells)
+  same sweep-18-exponent.csv (COMPLETED, 3 cells)
+  same sweep-19-comma-decimal.csv (FAILED, 0 cells)
+  same sweep-20-null-word.csv (COMPLETED, 3 cells)
+  same sweep-21-qty-change.csv (COMPLETED, 3 cells)
+  same sweep-22-amount-change.csv (COMPLETED, 3 cells)
+  same sweep-23-region-change.csv (COMPLETED, 3 cells)
+  same sweep-24-product-change.csv (COMPLETED, 3 cells)
+  same sweep-25-dup-order.csv (COMPLETED, 3 cells)
+== env latin1-IST (old-latin1-IST vs new-latin1-IST)
+D:/Genpact Sample/javapoc_programme/.prime/tmp/SBJ17-17/verify/compare.sh: line 24: old-latin1-IST/reports/report-20330101.csv: No such file or directory
+  DIFF sales-20261113.csv: outcome report
+      5c5
+      < report=no
+      ---
+      > report=yes
+  same sales-20261115.csv (COMPLETED, 27 cells)
+  same sales-bad.csv (FAILED, 0 cells)
+  same sweep-01-empty.csv (COMPLETED, 0 cells)
+  same sweep-02-header-only.csv (COMPLETED, 0 cells)
+  same sweep-03-one-row.csv (COMPLETED, 3 cells)
+  same sweep-04-reordered.csv (COMPLETED, 9 cells)
+  same sweep-05-negative.csv (COMPLETED, 3 cells)
+  same sweep-06-zero.csv (COMPLETED, 3 cells)
+  same sweep-07-ties.csv (COMPLETED, 6 cells)
+  same sweep-08-many-decimals.csv (COMPLETED, 3 cells)
+  same sweep-09-large.csv (COMPLETED, 3 cells)
+  same sweep-10-int-overflow.csv (FAILED, 0 cells)
+  DIFF sweep-11-bad-amount.csv: outcome
+      4c4
+      < error=Line 2: bad number (null)
+      ---
+      > error=Line 2: bad number (Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.)
+  same sweep-12-missing-column.csv (FAILED, 0 cells)
+  same sweep-13-extra-column.csv (FAILED, 0 cells)
+  same sweep-14-empty-region.csv (COMPLETED, 3 cells)
+  same sweep-15-unicode-region.csv (COMPLETED, 6 cells)
+  same sweep-16-crlf.csv (COMPLETED, 6 cells)
+  same sweep-17-spaces.csv (COMPLETED, 3 cells)
+  same sweep-18-exponent.csv (COMPLETED, 3 cells)
+  same sweep-19-comma-decimal.csv (FAILED, 0 cells)
+  same sweep-20-null-word.csv (COMPLETED, 3 cells)
+  same sweep-21-qty-change.csv (COMPLETED, 3 cells)
+  same sweep-22-amount-change.csv (COMPLETED, 3 cells)
+  same sweep-23-region-change.csv (COMPLETED, 3 cells)
+  same sweep-24-product-change.csv (COMPLETED, 3 cells)
+  same sweep-25-dup-order.csv (COMPLETED, 3 cells)
+inputs x environments compared: 112, differing: 6
+== reports against docs/reference (new, every environment)
+  default report-20261113: equal to reference
+  default report-20261115: equal to reference
+  fa-IR report-20261113: equal to reference
+  fa-IR report-20261115: equal to reference
+  tr-TR report-20261113: equal to reference
+  tr-TR report-20261115: equal to reference
+  latin1-IST report-20261113: equal to reference
+  latin1-IST report-20261115: equal to reference

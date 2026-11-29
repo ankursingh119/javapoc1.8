@@ -1,0 +1,114 @@
+== reference-run reports/report-20261113.csv
+same
+== reference-run reports/report-20261115.csv
+same
+== reference-run outcome-sales-20261113.csv.txt
+same
+== reference-run outcome-sales-20261115.csv.txt
+same
+== reference-run outcome-sales-bad.csv.txt
+same
+== reference-run java-version.txt
+1,3c1,4
+< openjdk version "1.8.0_514"
+< OpenJDK Runtime Environment (Temurin)(build 1.8.0_514-b01)
+< OpenJDK 64-Bit Server VM (Temurin)(build 25.514-b01, mixed mode)
+---
+> NOTE: Picked up JDK_JAVA_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/jdk.internal.ref=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/sun.nio.cs=ALL-UNNAMED --add-opens=java.base/sun.security.action=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED -Djdk.reflect.useDirectMethodHandle=false -Dio.netty.tryReflectionSetAccessible=true
+> openjdk version "17.0.21.1" 2026-11-17
+> OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+> OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+== reference-run sales_agg (timestamps masked)
+same
+== cluster-run sales_agg (clean)
+1c1
+< 2026-11-28 14:18:28,910 WARN  [main] util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+---
+> 2026-11-28 16:23:37,726 WARN  [main] util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+3,38c3,38
+<  20261113_EU_P1 column=a:orderCount, timestamp=1795875494975, value=2
+<  20261113_EU_P1 column=a:totalAmount, timestamp=1795875494975, value=26.25
+<  20261113_EU_P1 column=a:totalQty, timestamp=1795875494975, value=5
+<  20261113_US_P1 column=a:orderCount, timestamp=1795875494892, value=1
+<  20261113_US_P1 column=a:totalAmount, timestamp=1795875494892, value=30.00
+<  20261113_US_P1 column=a:totalQty, timestamp=1795875494892, value=5
+<  20261113_US_P2 column=a:orderCount, timestamp=1795875494892, value=1
+<  20261113_US_P2 column=a:totalAmount, timestamp=1795875494892, value=4.00
+<  20261113_US_P2 column=a:totalQty, timestamp=1795875494892, value=1
+<  20261115_APAC_P1 column=a:orderCount, timestamp=1795875504857, value=1
+<  20261115_APAC_P1 column=a:totalAmount, timestamp=1795875504857, value=36.00
+<  20261115_APAC_P1 column=a:totalQty, timestamp=1795875504857, value=6
+<  20261115_APAC_P2 column=a:orderCount, timestamp=1795875504801, value=1
+<  20261115_APAC_P2 column=a:totalAmount, timestamp=1795875504801, value=12.00
+<  20261115_APAC_P2 column=a:totalQty, timestamp=1795875504801, value=3
+<  20261115_APAC_P4 column=a:orderCount, timestamp=1795875505082, value=2
+<  20261115_APAC_P4 column=a:totalAmount, timestamp=1795875505082, value=38.97
+<  20261115_APAC_P4 column=a:totalQty, timestamp=1795875505082, value=3
+<  20261115_EU_P1 column=a:orderCount, timestamp=1795875504814, value=2
+<  20261115_EU_P1 column=a:totalAmount, timestamp=1795875504814, value=26.25
+<  20261115_EU_P1 column=a:totalQty, timestamp=1795875504814, value=5
+<  20261115_EU_P2 column=a:orderCount, timestamp=1795875505025, value=1
+<  20261115_EU_P2 column=a:totalAmount, timestamp=1795875505025, value=4.00
+<  20261115_EU_P2 column=a:totalQty, timestamp=1795875505025, value=1
+<  20261115_EU_P3 column=a:orderCount, timestamp=1795875505082, value=1
+<  20261115_EU_P3 column=a:totalAmount, timestamp=1795875505082, value=22.00
+<  20261115_EU_P3 column=a:totalQty, timestamp=1795875505082, value=4
+<  20261115_US_P1 column=a:orderCount, timestamp=1795875505088, value=1
+<  20261115_US_P1 column=a:totalAmount, timestamp=1795875505088, value=30.00
+<  20261115_US_P1 column=a:totalQty, timestamp=1795875505088, value=5
+<  20261115_US_P2 column=a:orderCount, timestamp=1795875504803, value=2
+<  20261115_US_P2 column=a:totalAmount, timestamp=1795875504803, value=12.00
+<  20261115_US_P2 column=a:totalQty, timestamp=1795875504803, value=3
+<  20261115_US_P3 column=a:orderCount, timestamp=1795875504856, value=1
+<  20261115_US_P3 column=a:totalAmount, timestamp=1795875504856, value=16.50
+<  20261115_US_P3 column=a:totalQty, timestamp=1795875504856, value=3
+---
+>  20261113_EU_P1 column=a:orderCount, timestamp=1795883005906, value=2
+>  20261113_EU_P1 column=a:totalAmount, timestamp=1795883005906, value=26.25
+>  20261113_EU_P1 column=a:totalQty, timestamp=1795883005906, value=5
+>  20261113_US_P1 column=a:orderCount, timestamp=1795883005817, value=1
+>  20261113_US_P1 column=a:totalAmount, timestamp=1795883005817, value=30.00
+>  20261113_US_P1 column=a:totalQty, timestamp=1795883005817, value=5
+>  20261113_US_P2 column=a:orderCount, timestamp=1795883005818, value=1
+>  20261113_US_P2 column=a:totalAmount, timestamp=1795883005818, value=4.00
+>  20261113_US_P2 column=a:totalQty, timestamp=1795883005818, value=1
+>  20261115_APAC_P1 column=a:orderCount, timestamp=1795883013639, value=1
+>  20261115_APAC_P1 column=a:totalAmount, timestamp=1795883013639, value=36.00
+>  20261115_APAC_P1 column=a:totalQty, timestamp=1795883013639, value=6
+>  20261115_APAC_P2 column=a:orderCount, timestamp=1795883013627, value=1
+>  20261115_APAC_P2 column=a:totalAmount, timestamp=1795883013627, value=12.00
+>  20261115_APAC_P2 column=a:totalQty, timestamp=1795883013627, value=3
+>  20261115_APAC_P4 column=a:orderCount, timestamp=1795883013767, value=2
+>  20261115_APAC_P4 column=a:totalAmount, timestamp=1795883013767, value=38.97
+>  20261115_APAC_P4 column=a:totalQty, timestamp=1795883013767, value=3
+>  20261115_EU_P1 column=a:orderCount, timestamp=1795883013644, value=2
+>  20261115_EU_P1 column=a:totalAmount, timestamp=1795883013644, value=26.25
+>  20261115_EU_P1 column=a:totalQty, timestamp=1795883013644, value=5
+>  20261115_EU_P2 column=a:orderCount, timestamp=1795883013888, value=1
+>  20261115_EU_P2 column=a:totalAmount, timestamp=1795883013888, value=4.00
+>  20261115_EU_P2 column=a:totalQty, timestamp=1795883013888, value=1
+>  20261115_EU_P3 column=a:orderCount, timestamp=1795883013763, value=1
+>  20261115_EU_P3 column=a:totalAmount, timestamp=1795883013763, value=22.00
+>  20261115_EU_P3 column=a:totalQty, timestamp=1795883013763, value=4
+>  20261115_US_P1 column=a:orderCount, timestamp=1795883013791, value=1
+>  20261115_US_P1 column=a:totalAmount, timestamp=1795883013791, value=30.00
+>  20261115_US_P1 column=a:totalQty, timestamp=1795883013791, value=5
+>  20261115_US_P2 column=a:orderCount, timestamp=1795883013629, value=2
+>  20261115_US_P2 column=a:totalAmount, timestamp=1795883013629, value=12.00
+>  20261115_US_P2 column=a:totalQty, timestamp=1795883013629, value=3
+>  20261115_US_P3 column=a:orderCount, timestamp=1795883013638, value=1
+>  20261115_US_P3 column=a:totalAmount, timestamp=1795883013638, value=16.50
+>  20261115_US_P3 column=a:totalQty, timestamp=1795883013638, value=3
+40c40
+< Took 0.3971 seconds
+---
+> Took 0.3803 seconds
+== cluster-run keys
+expected-same
+found-same
+cells: 36 main, 36 head
+== cluster java
+26/11/28 14:18:06 INFO SparkContext: Java version 1.8.0_512
+26/11/28 14:18:09 INFO ZooKeeper: Client environment:java.version=1.8.0_512
+26/11/28 14:18:09 INFO ZooKeeper: Client environment:java.home=/opt/java/openjdk
+26/11/28 16:23:19 INFO SparkContext: Java version 17.0.21.1
